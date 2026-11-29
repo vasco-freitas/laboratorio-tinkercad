@@ -17,3 +17,5 @@ Primeiro circuito prático de eletricidade básica desenvolvido no **Tinkercad C
   * 🔵 **Azul:** Neutro (ligado direto à lâmpada).
   * 🟤 **Castanho / Preto:** Fase (passa pelo interruptor).
   * 🟢🟡 **Verde e Amarelo:** Terra (proteção).
+
+![Esquema do Circuito](./NOME_EXATO_DA_IMAGEM.jpg)
