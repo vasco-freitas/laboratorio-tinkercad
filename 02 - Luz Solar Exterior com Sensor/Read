@@ -1,0 +1,23 @@
+# ☀️ Circuito 02: Luz Solar Exterior com Sensor de Movimento
+
+Sistema automático de iluminação exterior desenvolvido em **C/C++ (Arduino)** no **Tinkercad Circuits**. A lâmpada acende apenas quando anoitece (medido pelo painel solar) e há movimento detetado pelo sensor PIR.
+
+![Esquema do Circuito](./circuito.png)
+
+## 🔗 Testar Simulação Interativa
+👉 [Abrir circuito no Tinkercad](https://www.tinkercad.com/things/bNtWqdsnzC4-02-luz-solar-exterior-com-sensor)
+
+## 💻 Código Fonte
+O código escrito de raiz para este projeto encontra-se no ficheiro [`.ino`](./02___luz_solar_exterior_com_sensor1.ino) desta pasta.
+
+## 🛠️ Componentes Utilizados
+* **Arduino Uno R3**
+* **Painel Solar (Solar Cell):** Ligado ao pino analógico `A0` (medição de luminosidade).
+* **Sensor PIR:** Ligado ao pino digital `2` (deteção de movimento).
+* **LED + Resistência (`220 Ω`):** Ligado ao pino digital `13`.
+
+## 📚 Conceitos Aprendidos em C / Eletrónica
+* Estrutura base do Arduino: `void setup()` e `void loop()`.
+* Configuração de pinos: `pinMode(INPUT / OUTPUT)`.
+* Leitura digital (`digitalRead`) vs. leitura analógica (`analogRead` de `0` a `1023`).
+* Lógica condicional composta em C/C++ (`if` com operador lógico `&&` — AND) e calibração de limiar de sensores.
